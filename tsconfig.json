@@ -1,0 +1,17 @@
+{
+  "extends": "@react-native/typescript-config",
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "src/screen/homeScreen/index.jsx",
+    "src/components/Category/index.jsx",
+    "App.jsx",
+    "src/components/ProductCart/index.jsx",
+    "src/components/ProductsDetails/index.jsx",
+    "src/screen/cartScreen/index.jsx",
+    "src/screen/demy.jsx",
+    "src/components/CartCard/index.jsx",
+    "src/context/CartContext.js"
+  ],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
